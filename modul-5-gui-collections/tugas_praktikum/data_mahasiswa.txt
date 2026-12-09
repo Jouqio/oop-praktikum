@@ -1,0 +1,10 @@
+DATA MAHASISWA
+NIM        Nama                  Jurusan             IPK
+---------------------------------------------------------
+202512015  Dewi Lestari          Sistem Informasi    3.65
+202512027  Siti Aminah           Sistem Informasi    3.88
+202512031  Rizky Ramadhan        Teknik Informatika  3.60
+202512042  Syauqi Nuzul Abdi     Teknik Informatika  3.72
+---------------------------------------------------------
+Jumlah mahasiswa : 4
+Rata-rata IPK    : 3.71
